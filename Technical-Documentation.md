@@ -1,7 +1,3 @@
-Front-End
-- React with Redux
-- Material-UI (Google's material design adapted for React)
-
 Travis
 
 Linter
@@ -16,3 +12,14 @@ Pre-commit hooks
 
 Commit messages
 - [Commitizen](https://www.npmjs.com/package/commitizen) with [cz-conventional-changelog](https://www.npmjs.com/package/cz-conventional-changelog), which provides suggestions on how to structure commit messages according to [conventional changelog](https://github.com/conventional-changelog/conventional-changelog-angular/blob/master/index.js) standard used by Angular.
+
+Webpack
+- webpack.config inputs/outputs
+- Explain difference between running in development and running in production
+
+React
+- [Redux](https://www.npmjs.com/package/redux), to manage app state.
+- [Material-UI](http://www.material-ui.com/), Google's material design adapted for React.
+
+Hosting
+- [Heroku](https://www.heroku.com/)
