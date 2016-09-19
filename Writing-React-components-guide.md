@@ -93,3 +93,30 @@ module.exports = AddTodo;
 ```
 
 Congratulations you made a smart component!
+
+# 6. Storybooking
+Let's check out how it looks!
+
+## 6a. Create a new story in stories
+Go to the stories directory. Create a new file. This is where you choose which stories (scenarios) you would like to at.
+
+```javascript
+storiesOf('NewTaskForm', module)
+  .add('simple', () =>
+    <NewTaskForm />
+  );
+```
+
+## 6b. Update the storybook config file
+Go to the .storybook directory and update the loadStories function with your story file:
+
+```javascript
+const loadStories = () => {
+  require('../stories/new_task_form');
+```
+
+## 6c. Run storybook
+Now run storybook and have a play with your component.
+```bash
+$ npm run storybook
+```
