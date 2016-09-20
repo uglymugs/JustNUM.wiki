@@ -17,9 +17,9 @@ cases =
       sp: boolean, //tickbox
       info: boolean, //tickbox
       referral: boolean, //tickbox
-      area: string, //tickbox
-      code: string, //tickbox
-      operation: string, //tickbox
+      area: string, //textfield
+      code: string, //textfield
+      operation: string, //textfield
     },
    contacts:
     [
@@ -29,19 +29,26 @@ cases =
         phoneNumber: string, //textfield
       }
     ],
+   timeline:
+    {
+      dateCreated: datetime, //automatically created
+      username: string, //automatically created
+      timelineTitle: string, //textfield
+      timelineBody: string, //textarea
+    },
    notes:
     [
      {
        dateCreated: datetime, //automatically created
        username: string, //automatically created
-       nodeTitle: string, //textfield
-       nodeBody: string, //textarea
+       noteTitle: string, //textfield
+       noteBody: string, //textarea
      },
      {
        dateCreated: datetime, //automatically created
        username: string, //automatically created
-       nodeTitle: string, //textfield
-       nodeBody: string, //textarea
+       noteTitle: string, //textfield
+       noteBody: string, //textarea
      },
     ]
   },
